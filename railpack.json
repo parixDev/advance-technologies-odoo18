@@ -1,0 +1,4 @@
+{
+  "$schema": "https://schema.railpack.com",
+  "buildAptPackages": ["libldap2-dev", "libsasl2-dev"]
+}
